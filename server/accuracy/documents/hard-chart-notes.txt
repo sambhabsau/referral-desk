@@ -1,0 +1,38 @@
+*** SAMPLE FOR TESTING - NOT A REAL PATIENT ***
+HOLLINBROOK HEALTH CENTER                                   Chart export 12/10/2026
+
+PT: DELACROIX-HUGHES, MAREN T        DOB 10/27/1959   67F   MRN 2204417
+H: 630-555-0121 (DISCONNECTED per call 11/30)   C: 630-555-0186   W: retired
+Emerg: Hughes, Colm (son) 630-555-0187
+Pharmacy: Birchway Drugs 630-555-0135
+
+COVERAGE HISTORY
+  Tallowmere Health PPO      ID THP-4417720      01/01/2024 - 10/31/2026   TERMED
+  Ostrander Valley HMO       ID OVH-3058816      11/01/2026 -              ACTIVE
+
+--------------------------------------------------------------------------------
+11/12/2026  OFFICE VISIT   Nakagawa, Grace, NP   (supervising: Helen Marsh, MD)
+
+CC: "my stomach is burning again"
+67F, hx GERD (K21.9), HTN (I10), hypothyroid (E03.9), R knee OA (M17.11). Six weeks of
+burning epigastric pain, worse on an empty stomach. Taking naproxen for her knee, 2-3x/day.
+Denies melena. Last colonoscopy 04/2023 w/ Dr. Iversen, normal, repeat 10 yrs.
+A/P: stop naproxen. Start pantoprazole 40. H. pylori stool antigen sent. RTC 2 wk.
+
+--------------------------------------------------------------------------------
+11/27/2026  RESULT NOTE   Marsh, Helen, MD   NPI 9000000014
+
+H. pylori negative. Hgb 11.2 (was 13.0 in Feb). Msg sent to Grace.
+
+--------------------------------------------------------------------------------
+12/09/2026  OFFICE VISIT   Nakagawa, Grace, NP   (supervising: Helen Marsh, MD)
+
+Not better on PPI. Now one episode of black stool last wk. VSS. Abd soft, mild epigastric
+tenderness. Discussed colonoscopy, not indicated at this time.
+A/P:
+  1. Suspected gastric ulcer, K25.9 - REFER TO GI for EGD, soonest available.
+  2. HTN I10 - stable, no change.
+  3. Knee OA M17.11 - acetaminophen only. Ortho referral (Dr. Pruitt) for injection.
+
+GI referral entered by G. Nakagawa NP, NPI 9000000159, to Lakeside GI Associates.
+Electronically signed 12/09/2026 16:22

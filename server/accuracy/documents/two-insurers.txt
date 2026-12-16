@@ -1,0 +1,13 @@
+REFERRAL REQUEST
+
+Patient: Bernard Kowalczyk
+Date of birth: 02/08/1951
+Home phone: 847-555-0133
+
+Secondary coverage: Quillhaven Mutual, ID QHM-1140527
+Primary coverage: Larkfield Mutual PPO, ID LMP-6602319
+
+Dx: K57.30
+Requested: Colonoscopy
+
+Referring: Dr. Naomi Feldt, NPI 9000000167

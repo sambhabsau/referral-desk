@@ -1,0 +1,14 @@
+MSH|^~\&|WRENCHART|DUNMARROW INTERNAL MEDICINE|INTAKE|LAKESIDE GI ASSOCIATES|20261210091500||REF^I12^REF_I12|MSG0041877|T|2.5.1
+RF1|P^Pending^HL70283|R^Routine^HL70280||||REF-20261210-0093|20261210
+PRD|RT^Referred to Provider^HL70286|Whitlock^Simon^^^^MD||LAKESIDE GI ASSOCIATES|^WPN^PH^^^312^5550190||9000000183^NPI
+PRD|RP^Referring Provider^HL70286|Adeyemi^Samuel^^^^MD||DUNMARROW INTERNAL MEDICINE|^WPN^PH^^^847^5550113||9000000022^NPI
+PRD|PP^Primary Care Provider^HL70286|Feldt^Naomi^^^^MD||AVERLEIGH MEDICAL GROUP|||9000000167^NPI
+PID|1||00719334^^^DUNMARROW^MR||Pemberly^Odalys^R^^Ms.||19820417|F|||18 Quarry Lane^^Lakemoor^IL^60000||^PRN^PH^^^847^5550136~^PRN^CP^^^847^5550149^^PREFERRED|^WPN^PH^^^847^5550137
+NK1|1|Pemberly^Luis|SPO^Spouse^HL70063||^PRN^PH^^^847^5550138
+IN1|1|CLHPPO|CLH01|Copperlantern Health Plan||||||||||||Pemberly^Odalys^R|SEL^Self^HL70063|19820417||||||||||||||||||CLH-90346127
+IN1|2|QHMPPO|QHM01|Quillhaven Mutual||||||||||||Pemberly^Luis|SPO^Spouse^HL70063|19800902||||||||||||||||||QHM-1180453-02
+DG1|1||E11.9^Type 2 diabetes mellitus without complications^I10C|||W|||||||||2
+DG1|2||K29.50^Unspecified chronic gastritis without bleeding^I10C|||W|||||||||1
+PR1|1||43239^Upper endoscopy with biopsy^C4
+NTE|1||Colonoscopy 2024 normal. Metformin 1000 mg BID.
+NTE|2||SAMPLE FOR TESTING - NOT A REAL PATIENT

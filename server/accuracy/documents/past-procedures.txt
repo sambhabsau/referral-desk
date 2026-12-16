@@ -1,0 +1,11 @@
+Patient name: Oscar Villanueva
+DOB: 1/5/1960
+Mobile: 312-555-0187
+Plan: Larkfield Mutual PPO
+Policy no: LMP-9073344
+
+History: Colonoscopy in 2019, two polyps removed. Upper endoscopy in 2021, normal. Appendectomy in 1984.
+
+Plan of care: please perform a hydrogen breath test for suspected bacterial overgrowth. Diagnosis K63.8219. No other procedure is needed at this time.
+
+Dr. Helen Marsh (NPI 9000000014)

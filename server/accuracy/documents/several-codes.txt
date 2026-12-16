@@ -1,0 +1,10 @@
+Patient name: Miriam Adler
+Date of birth: 1982-01-30
+Patient phone: 773-555-0120
+Payer: Copperlantern Health Plan
+Member ID: CLH-61120984
+Primary diagnosis: K50.90
+Secondary diagnosis: D50.9
+Procedure ordered: Colonoscopy
+Referring provider: Grace Nakagawa, NP
+Referring NPI: 9000000159
