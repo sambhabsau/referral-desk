@@ -2,6 +2,10 @@
 
 Referral Desk turns a messy medical referral into a complete one. It reads the document, pulls out the nine details a clinic needs, and flags whatever is missing before anyone tries to book the patient.
 
+[![Watch the 3-minute demo of Referral Desk on Loom](https://cdn.loom.com/sessions/thumbnails/61e8a668dad8491d895da95505db2973-bbd89c5da4f64238.gif)](https://www.loom.com/share/61e8a668dad8491d895da95505db2973)
+
+**[Watch the 3-minute demo](https://www.loom.com/share/61e8a668dad8491d895da95505db2973)**
+
 All patients, clinics and insurers in this project are made up. It is a demo, so do not enter real patient information.
 
 ![A handwritten form with crossed-out answers, beside the corrected details the app read from it](demo/screenshots/corrected-handwriting.png)
