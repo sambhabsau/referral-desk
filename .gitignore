@@ -55,6 +55,8 @@ coverage/
 playwright-report/
 playwright/.cache/
 test-results/
+# Logs and page snapshots from the Playwright browser
+.playwright-mcp/
 
 # Editor and OS noise
 .DS_Store
