@@ -4,7 +4,9 @@ Referral Desk turns a messy medical referral into a complete one. It reads the d
 
 [![Watch the 3-minute demo of Referral Desk on Loom](https://cdn.loom.com/sessions/thumbnails/61e8a668dad8491d895da95505db2973-bbd89c5da4f64238.gif)](https://www.loom.com/share/61e8a668dad8491d895da95505db2973)
 
-**[Watch the 3-minute demo](https://www.loom.com/share/61e8a668dad8491d895da95505db2973)**
+**[Watch the 3-minute demo](https://www.loom.com/share/61e8a668dad8491d895da95505db2973)** to see it working.
+
+**[Watch Referral Desk: a technical walkthrough](https://1drv.ms/v/c/5357cf724083ae4c/IQDvdv2_34NpRpBpN-KL2_26AQrvMYiaVwgtgjJ2mspM3ME?e=UMJKFc)** (10 minutes) for how it works inside, how it was tested, and what a real clinic would need.
 
 All patients, clinics and insurers in this project are made up. It is a demo, so do not enter real patient information.
 
